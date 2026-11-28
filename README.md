@@ -1,6 +1,6 @@
 # Hi, I'm James 👋
 
-**Web producer and Product-Centric Engineer** based in Kenya 🇰🇪
+**Web producer  based in EastbAfrica 🇰🇪
 
 I build web products from idea to deployment with **Next.js, TypeScript, and Node.js**. My background in web production means I think about more than code: content, structure, delivery, and what the people using the site actually need.
 
