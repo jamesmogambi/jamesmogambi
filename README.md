@@ -1,6 +1,6 @@
 # Hi, I'm James 👋
 
-**Web producer  based in EastbAfrica 🇰🇪
+**Web producer  based in East Africa 🇰🇪
 
 I build web products from idea to deployment with **Next.js, TypeScript, and Node.js**. My background in web production means I think about more than code: content, structure, delivery, and what the people using the site actually need.
 
