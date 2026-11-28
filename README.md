@@ -25,10 +25,11 @@ A read-only web dashboard for [Concord MCP](https://github.com/get-concord-ai/co
 
 | | |
 |---|---|
-| **Frontend** | Next.js, React, TypeScript, Tailwind CSS |
-| **Backend** | Node.js, MySQL |
-| **AI tooling** | MCP servers, AI coding agents (Kilo Code, Cursor) |
-| **Strengths** | Web production, content structure, shipping and documenting projects |
+| **Web Technologies** | Next.js, HTML, CSS 
+| **CMS** |  Wordpress | Sanity CMS
+| **Databases** |  MySQL |
+| **AI tooling** | AI Coding Agents (Claude Code,Kilo Code)
+| **Strengths** | Web production, web content management, web development, Email Development
 
 ---
 
@@ -36,7 +37,7 @@ A read-only web dashboard for [Concord MCP](https://github.com/get-concord-ai/co
 
 ## 📫 Let's connect
 
-- 💼 [LinkedIn](www.linkedin.com/in/james-mogambi-684050446)
+- 💼 [LinkedIn](https://www.linkedin.com/in/james-mogambi-684050446)
 - ✉️ mugambijames96@gmail.com
 - 🌐 [Blog](https://dev.to/james_mugambi_494c7da2b07)
 
