@@ -2,9 +2,8 @@
 
 **Web producer  based in East Africa 🇰🇪
 
-I build web products from idea to deployment with **Next.js, TypeScript, and Node.js**. My background in web production means I think about more than code: content, structure, delivery, and what the people using the site actually need.
 
-Right now I'm exploring **MCP (Model Context Protocol)** and **multi-agent developer tooling**: how AI coding agents can work in the same codebase without stepping on each other.
+Web content manager working in Sanity (headless CMS) and WordPress, building with Next.js. Hands-on experience in SEO, AEO/GEO, site migrations and content audits. Comfortable with HTML and CSS.
 
 ---
 
