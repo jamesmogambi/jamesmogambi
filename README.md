@@ -24,11 +24,11 @@ A read-only web dashboard for [Concord MCP](https://github.com/get-concord-ai/co
 
 | | |
 |---|---|
-| **Web Technologies** | Next.js, HTML, CSS 
-| **CMS** | Wordpress , Headless CMS
+| **Web Technologies** | Next.js, HTML, CSS ,
+| **CMS** |  Headless CMS
 | **Databases** |  MySQL  
 | **AI tooling** | AI Coding Agents (Claude Code,Kilo Code)
-| **Strengths** | Web production, web content management, web development, Email Development
+| **Strengths** | Web production, web content management, web development, Digital marketing
 
 ---
 
