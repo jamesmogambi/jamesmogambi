@@ -1,4 +1,4 @@
-# Hi, I'm James 👋
+# Hi, I'm Jim 👋
 
 **Web producer based in East Africa 🇰🇪
 
