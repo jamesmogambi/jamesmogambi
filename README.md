@@ -1,8 +1,5 @@
 # Hi, I'm Jim 👋
 
-**Web producer based in East Africa 🇰🇪
-
-
 Web producer with hands-on CMS experience, including a 10+ page site migration and a site-wide SEO cleanup project. Comfortable in HTML, CSS and Next.js.
 
 ---
