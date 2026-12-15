@@ -1,9 +1,9 @@
 # Hi, I'm James 👋
 
-**Web producer  based in East Africa 🇰🇪
+**Web producer based in East Africa 🇰🇪
 
 
-Web content manager working in Sanity (headless CMS) and WordPress, building with Next.js. Hands-on experience in SEO, AEO/GEO, site migrations and content audits. Comfortable with HTML and CSS.
+Web producer with hands-on CMS experience, including a 10+ page site migration and a site-wide SEO cleanup project. Comfortable in HTML, CSS and Next.js.
 
 ---
 
@@ -24,11 +24,11 @@ A read-only web dashboard for [Concord MCP](https://github.com/get-concord-ai/co
 
 | | |
 |---|---|
-| **Web Technologies** | Next.js, HTML, CSS ,
-| **CMS** |  Headless CMS
+| **Web Technologies** | Next.js, HTML, CSS ,ES6+
+| **CMS** |  Sanity CMS
 | **Databases** |  MySQL  
-| **AI tooling** | AI Coding Agents (Claude Code,Kilo Code)
-| **Strengths** | Web production, web content management, web development, Digital marketing
+| **AI tooling** | AI Agents (Claude Code,Kilo Code)
+| **Strengths** | Web production,Martech
 
 ---
 
@@ -38,6 +38,6 @@ A read-only web dashboard for [Concord MCP](https://github.com/get-concord-ai/co
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/james-mogambi-684050446)
 - ✉️ mugambijames96@gmail.com
-- 🌐 [Blog](https://dev.to/james_mugambi_494c7da2b07)
+- 🌐 [portfolio](https://jim-web-admin.vercel.app/)
 
 *Open to  collaborations.*
